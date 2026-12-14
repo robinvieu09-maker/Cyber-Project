@@ -1,0 +1,30 @@
+﻿NEXUS 09  /  CYBER PROJECT
+Version Windows x64 du 15 décembre 2026
+
+Extrayez tout le ZIP dans un dossier Cyber Project vide.
+Double-cliquez sur Lancer.cmd. Gardez la console ouverte pendant le jeu.
+Le navigateur ouvre automatiquement le serveur Vite. Si le port 5173
+est occupé, utilisez l'adresse indiquée dans cette console.
+Pour arrêter le serveur, utilisez Ctrl+C dans cette console.
+
+Le dossier work contient Node.js portable et npm. Les dépendances sont
+déjà installées. Si node_modules est supprimé, le lanceur tentera de
+le restaurer avec npm ci, ce qui nécessitera une connexion Internet.
+
+Développement en direct
+Ouvrez ce dossier dans votre éditeur. Enregistrez une modification
+dans src ou public pour la voir dans le navigateur pendant que Vite tourne.
+Pour reconstruire dist, ouvrez PowerShell dans ce dossier et exécutez
+  $env:Path = "$PWD\work\node-v22.16.0-win-x64;$env:Path"
+  npm.cmd run build
+
+Le ZIP est un instantané. Pour continuer ici avec Codex, ouvrez le dossier
+extrait comme projet dans Codex et poursuivez les modifications dedans.
+Les modifications faites dans une autre copie ne se synchronisent pas.
+
+La sauvegarde de partie est locale au profil du navigateur et à l'adresse
+du serveur, port compris. Elle ne fait pas partie du ZIP.
+
+ZQSD / WASD pour marcher, souris pour viser, clic gauche pour tirer
+ou choisir un socle, espace ou clic droit pour le dash, molette pour
+zoomer et R pour rétablir la vue générale.
